@@ -1,0 +1,60 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Test, coverage, and profiling
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.log
+
+# Local data and downloads
+data/
+*.csv
+*.tsv
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# Generated outputs
+outputs/metrics/*.json
+outputs/metrics/*.csv
+outputs/figures/*.png
+outputs/figures/*.pdf
+
+# Compact derived artifacts required by the public demo
+!outputs/impact/hybrid/hybrid_comparisons.csv
+!outputs/impact/hybrid/hybrid_case_rows.csv
+
+# Keep directories and friendly placeholder files
+!outputs/metrics/.gitkeep
+!outputs/figures/.gitkeep
