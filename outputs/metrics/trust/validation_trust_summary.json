@@ -1,0 +1,17 @@
+{
+  "partition": "validation",
+  "n_rows": 9768,
+  "n_valid_actions": 9563,
+  "action_counts": {
+    "REVIEW": 6672,
+    "ACCEPT": 2027,
+    "REJECT": 864
+  },
+  "action_percentages": {
+    "REVIEW": 69.77,
+    "ACCEPT": 21.2,
+    "REJECT": 9.03
+  },
+  "missing_lfd_cases": 205,
+  "fuzzy_fallback_frequency": 0
+}

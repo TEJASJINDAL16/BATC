@@ -1,0 +1,17 @@
+{
+  "partition": "test",
+  "n_rows": 9769,
+  "n_valid_actions": 9550,
+  "action_counts": {
+    "REVIEW": 6729,
+    "ACCEPT": 1920,
+    "REJECT": 901
+  },
+  "action_percentages": {
+    "REVIEW": 70.46,
+    "ACCEPT": 20.1,
+    "REJECT": 9.43
+  },
+  "missing_lfd_cases": 219,
+  "fuzzy_fallback_frequency": 0
+}

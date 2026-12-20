@@ -1,0 +1,32 @@
+# BATC Lab default configuration.
+# This configuration is intended to be the authoritative baseline configuration.
+random_seed: 7
+
+data:
+  dataset_name: "adult"
+  dataset_version: 2
+  dataset_id: "adult"
+  target_column: "income"
+  protected_attributes:
+    - "sex"
+    - "race"
+  exclude_protected: true
+  split:
+    train: 0.60
+    validation: 0.20
+    test: 0.20
+  leakage_guard: true
+
+models:
+  ensemble:
+    n_estimators: 200
+    model_names:
+      - "logistic_regression"
+      - "random_forest"
+      - "extra_trees"
+      - "hist_gradient_boosting"
+
+outputs:
+  metrics_dir: "outputs/metrics"
+  figures_dir: "outputs/figures"
+  results_prefix: "batc"

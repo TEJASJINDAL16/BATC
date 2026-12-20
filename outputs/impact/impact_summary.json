@@ -1,0 +1,114 @@
+{
+  "budgets": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "methods": [
+    "confidence_only",
+    "uncertainty_only",
+    "batc"
+  ],
+  "notes": [
+    "All methods are evaluated on the same complete-case rows with valid confidence, uncertainty, and CTS values.",
+    "Rows with missing CTS are excluded from the fair comparison and counted separately as BATC missingness.",
+    "Ground-truth labels are used only for classification-error evaluation and never to build risk scores."
+  ],
+  "partitions": {
+    "validation": {
+      "partition": "validation",
+      "n_total_rows": 9768,
+      "n_complete_case_rows": 9563,
+      "n_missing_cts": 205,
+      "missing_cts_fraction": 0.020986895986895987,
+      "budgets": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "methods": {
+        "confidence_only": {
+          "auroc": 0.8424323443711074,
+          "average_precision": 0.3963622210895603
+        },
+        "uncertainty_only": {
+          "auroc": 0.775755034025638,
+          "average_precision": 0.3024303786313364
+        },
+        "batc": {
+          "auroc": 0.5693107364618922,
+          "average_precision": 0.22761599748739292
+        }
+      },
+      "full_case_summary": {
+        "n_total_rows": 9768,
+        "n_complete_case_rows": 9563,
+        "n_missing_cts": 205,
+        "missing_cts_fraction": 0.020986895986895987,
+        "methods": {
+          "confidence_only": {
+            "n_rows_scored": 9563,
+            "score_column": "confidence_only"
+          },
+          "uncertainty_only": {
+            "n_rows_scored": 9563,
+            "score_column": "uncertainty_only"
+          },
+          "batc": {
+            "n_rows_scored": 9563,
+            "score_column": "batc"
+          }
+        }
+      }
+    },
+    "test": {
+      "partition": "test",
+      "n_total_rows": 9769,
+      "n_complete_case_rows": 9550,
+      "n_missing_cts": 219,
+      "missing_cts_fraction": 0.022417852390213943,
+      "budgets": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "methods": {
+        "confidence_only": {
+          "auroc": 0.8502182801697655,
+          "average_precision": 0.4100012886516943
+        },
+        "uncertainty_only": {
+          "auroc": 0.7844491680025234,
+          "average_precision": 0.3034882700114215
+        },
+        "batc": {
+          "auroc": 0.5837868655268926,
+          "average_precision": 0.24878862596775214
+        }
+      },
+      "full_case_summary": {
+        "n_total_rows": 9769,
+        "n_complete_case_rows": 9550,
+        "n_missing_cts": 219,
+        "missing_cts_fraction": 0.022417852390213943,
+        "methods": {
+          "confidence_only": {
+            "n_rows_scored": 9550,
+            "score_column": "confidence_only"
+          },
+          "uncertainty_only": {
+            "n_rows_scored": 9550,
+            "score_column": "uncertainty_only"
+          },
+          "batc": {
+            "n_rows_scored": 9550,
+            "score_column": "batc"
+          }
+        }
+      }
+    }
+  }
+}
